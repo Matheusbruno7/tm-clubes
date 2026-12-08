@@ -1,69 +1,69 @@
 {
  "meta": {
-  "gerado_em": "2026-12-01T04:06:43+00:00",
+  "gerado_em": "2026-12-08T03:13:55+00:00",
   "rating_oficial_ate": "2026-09-27",
   "ano_ranking": 2026,
   "fonte": "CBTM – rankings e rating públicos (live.cbtm.org.br) e clubes federados (cbtm.org.br)",
   "aviso": "Os dados usam os números dos atletas do último ano (últimas 52 semanas).",
   "perfis_amostrados": 300
  },
- "b0": 0.30623,
- "b1": 0.33865,
- "jogos": 11848,
+ "b0": 0.28288,
+ "b1": 0.33052,
+ "jogos": 11619,
  "calibracao": [
   {
    "delta": 12.0,
-   "jogos": 722,
-   "observado": 0.607,
-   "previsto": 0.586
+   "jogos": 714,
+   "observado": 0.611,
+   "previsto": 0.58
   },
   {
    "delta": 37.0,
-   "jogos": 633,
-   "observado": 0.532,
-   "previsto": 0.606
+   "jogos": 604,
+   "observado": 0.54,
+   "previsto": 0.6
   },
   {
    "delta": 74.5,
-   "jogos": 1106,
-   "observado": 0.667,
-   "previsto": 0.636
+   "jogos": 1124,
+   "observado": 0.632,
+   "previsto": 0.629
   },
   {
    "delta": 124.5,
-   "jogos": 828,
-   "observado": 0.661,
-   "previsto": 0.674
+   "jogos": 925,
+   "observado": 0.64,
+   "previsto": 0.667
   },
   {
    "delta": 174.5,
-   "jogos": 896,
-   "observado": 0.762,
-   "previsto": 0.71
+   "jogos": 849,
+   "observado": 0.777,
+   "previsto": 0.703
   },
   {
    "delta": 249.5,
-   "jogos": 1085,
+   "jogos": 1136,
    "observado": 0.724,
-   "previsto": 0.76
+   "previsto": 0.752
   },
   {
    "delta": 349.5,
-   "jogos": 943,
-   "observado": 0.836,
-   "previsto": 0.816
+   "jogos": 990,
+   "observado": 0.838,
+   "previsto": 0.808
   },
   {
    "delta": 449.5,
-   "jogos": 625,
-   "observado": 0.808,
-   "previsto": 0.862
+   "jogos": 626,
+   "observado": 0.802,
+   "previsto": 0.854
   },
   {
    "delta": 650.0,
-   "jogos": 5010,
-   "observado": 0.928,
-   "previsto": 0.925
+   "jogos": 4651,
+   "observado": 0.921,
+   "previsto": 0.919
   }
  ]
 }
